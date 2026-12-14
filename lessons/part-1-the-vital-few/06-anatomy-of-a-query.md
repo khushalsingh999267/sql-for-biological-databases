@@ -86,7 +86,7 @@ Take this question: *"For each chromosome, how many protein-coding genes are kin
 2. Which tables hold the facts? Gene type in `locus_types`, EC numbers in `gene_enzymes`, chromosome in `genes`. → `FROM genes JOIN locus_types JOIN gene_enzymes`
 3. Which rows qualify? Protein-coding, EC like `2.7.%`. → `WHERE`
 4. What do you calculate? Number of distinct genes (one gene can have several EC numbers!). → `COUNT(DISTINCT g.hgnc_id)`
-5. How should it be presented? Biggest first, five rows. → `ORDER BY ... DESC LIMIT 5`
+5. How should it be presented? Biggest first, five rows, ties broken by chromosome. → `ORDER BY ... DESC, ... LIMIT 5`
 
 ```sql
 SELECT g.chromosome,
@@ -97,7 +97,7 @@ JOIN gene_enzymes AS e  ON g.hgnc_id       = e.hgnc_id
 WHERE lt.locus_group = 'protein-coding gene'
   AND e.ec_number LIKE '2.7.%'
 GROUP BY g.chromosome
-ORDER BY kinase_genes DESC
+ORDER BY kinase_genes DESC, g.chromosome   -- tie-break so the order is stable
 LIMIT 5;
 ```
 
@@ -108,9 +108,9 @@ Output:
 |---|---|
 | 1 | 34 |
 | 17 | 26 |
-| 3 | 21 |
 | 19 | 21 |
-| 2 | 17 |
+| 3 | 21 |
+| 10 | 17 |
 
 *5 rows.*
 <!-- /result -->
