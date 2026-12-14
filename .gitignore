@@ -1,0 +1,7 @@
+# raw downloads are re-fetched by scripts/build_database.py
+data/raw/
+# practice copies made while following Part 3
+data/practice*.sqlite
+*.sqlite-journal
+__pycache__/
+.DS_Store

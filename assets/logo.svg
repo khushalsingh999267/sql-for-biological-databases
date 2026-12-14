@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="SQL for biological databases logo">
+  <rect x="2" y="2" width="116" height="116" rx="24" fill="#0f3b57"/>
+  <!-- database cylinder -->
+  <g fill="none" stroke="#7fd3c7" stroke-width="5">
+    <ellipse cx="46" cy="34" rx="24" ry="9"/>
+    <path d="M22 34v52c0 5 10.7 9 24 9s24-4 24-9V34"/>
+    <path d="M22 51c0 5 10.7 9 24 9s24-4 24-9"/>
+    <path d="M22 68c0 5 10.7 9 24 9s24-4 24-9"/>
+  </g>
+  <!-- double helix -->
+  <g fill="none" stroke-width="4.5" stroke-linecap="round">
+    <path d="M84 22c16 12 16 26 0 38s-16 26 0 38" stroke="#f2b84b"/>
+    <path d="M100 22c-16 12-16 26 0 38s16 26 0 38" stroke="#f07167"/>
+  </g>
+  <g stroke="#e8eef2" stroke-width="3" stroke-linecap="round">
+    <line x1="87" y1="30" x2="97" y2="30"/>
+    <line x1="88" y1="51" x2="96" y2="51"/>
+    <line x1="87" y1="68" x2="97" y2="68"/>
+    <line x1="88" y1="89" x2="96" y2="89"/>
+  </g>
+</svg>

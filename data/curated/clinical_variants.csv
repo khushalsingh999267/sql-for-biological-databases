@@ -1,0 +1,24 @@
+rsid,gene_symbol,protein_change,legacy_name,consequence,clinical_significance,condition,origin
+rs334,HBB,p.Glu7Val,HbS (E6V),missense_variant,pathogenic,Sickle cell disease,germline
+rs113993960,CFTR,p.Phe508del,F508del,inframe_deletion,pathogenic,Cystic fibrosis,germline
+rs75527207,CFTR,p.Gly551Asp,G551D,missense_variant,pathogenic,Cystic fibrosis,germline
+rs1800562,HFE,p.Cys282Tyr,C282Y,missense_variant,pathogenic,Hereditary hemochromatosis,germline
+rs5030858,PAH,p.Arg408Trp,R408W,missense_variant,pathogenic,Phenylketonuria,germline
+rs76763715,GBA1,p.Asn409Ser,N370S,missense_variant,pathogenic,Gaucher disease,germline
+rs6025,F5,p.Arg534Gln,Factor V Leiden (R506Q),missense_variant,risk factor,Venous thromboembolism,germline
+rs429358,APOE,p.Cys130Arg,APOE e4 (C112R),missense_variant,risk factor,Alzheimer disease,germline
+rs7412,APOE,p.Arg176Cys,APOE e2 (R158C),missense_variant,risk factor,Hyperlipoproteinemia type III,germline
+rs1799853,CYP2C9,p.Arg144Cys,CYP2C9*2,missense_variant,drug response,Warfarin dose requirement,germline
+rs1057910,CYP2C9,p.Ile359Leu,CYP2C9*3,missense_variant,drug response,Warfarin dose requirement,germline
+rs9923231,VKORC1,,VKORC1 -1639G>A,upstream_gene_variant,drug response,Warfarin dose requirement,germline
+rs4244285,CYP2C19,,CYP2C19*2,splice_variant,drug response,Clopidogrel response,germline
+rs3892097,CYP2D6,,CYP2D6*4,splice_variant,drug response,Codeine and tamoxifen metabolism,germline
+rs4149056,SLCO1B1,p.Val174Ala,SLCO1B1*5,missense_variant,drug response,Simvastatin-induced myopathy,germline
+rs2231142,ABCG2,p.Gln141Lys,Q141K,missense_variant,risk factor,Gout and high serum urate,germline
+rs671,ALDH2,p.Glu504Lys,ALDH2*2 (E487K),missense_variant,drug response,Alcohol flushing reaction,germline
+rs1801133,MTHFR,p.Ala222Val,C677T,missense_variant,risk factor,Mild hyperhomocysteinemia,germline
+rs4988235,MCM6,,LCT -13910C>T,intron_variant,trait,Lactase persistence,germline
+rs12913832,HERC2,,HERC2 eye colour SNP,intron_variant,trait,Blue/brown eye colour,germline
+rs1815739,ACTN3,p.Arg577Ter,R577X,stop_gained,trait,Muscle performance (sprint vs endurance),germline
+rs113488022,BRAF,p.Val600Glu,V600E,missense_variant,pathogenic,"Melanoma, colorectal and thyroid cancers",somatic
+rs121913529,KRAS,p.Gly12Asp,G12D,missense_variant,pathogenic,"Pancreatic, colorectal and lung cancers",somatic
